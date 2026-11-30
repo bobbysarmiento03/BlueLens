@@ -13,7 +13,7 @@ jobs:
           java-version: 17
       - uses: android-actions/setup-android@v3
       - run: |
-                    unzip -q "$(ls *.zip | head -n 1)"
+          unzip -q "$(ls *.zip | head -n 1)"
           cd BtLens
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
